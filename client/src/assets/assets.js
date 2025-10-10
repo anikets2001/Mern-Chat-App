@@ -34,6 +34,7 @@ const assets = {
     menu_icon,
     arrow_icon,
     code,
+    img1,
     bgImage,
     profile_martin
 }
